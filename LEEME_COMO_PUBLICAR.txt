@@ -1,0 +1,40 @@
+CÓMO PUBLICAR TU PÁGINA WEB (gratis, con GitHub Pages)
+======================================================
+
+1. SUBIR LA PÁGINA
+   a) Crea una cuenta en https://github.com (por ejemplo, usuario "elicerna").
+   b) Crea un repositorio nuevo PÚBLICO con el nombre exacto: elicerna.github.io
+      (usa tu propio usuario en lugar de "elicerna").
+   c) Dentro del repositorio: "Add file" > "Upload files" y arrastra TODO el
+      contenido de esta carpeta (index.html, galeria.js, robots.txt, sitemap.xml
+      y las carpetas img y galeria). Pulsa "Commit changes".
+   d) En "Settings" > "Pages", verifica que la fuente sea la rama "main".
+      En uno o dos minutos tu página estará en https://elicerna.github.io
+
+2. CAMBIAR "TU-DIRECCION-WEB"
+   En index.html, robots.txt y sitemap.xml reemplaza TU-DIRECCION-WEB por tu
+   dirección real (ejemplo: elicerna.github.io). Se edita desde GitHub con el
+   ícono del lápiz.
+
+3. TU FOTO DE PERFIL
+   Sube tu foto a la carpeta img con el nombre foto-perfil.jpg y en index.html
+   cambia "img/foto-perfil.svg" por "img/foto-perfil.jpg" (aparece 3 veces).
+
+4. PUBLICAR FOTOS Y VIDEOS
+   a) Sube la foto a galeria/fotos (o el video corto .mp4 a galeria/videos).
+      Antes, reduce las fotos a unos 1600 px de ancho para que carguen rápido.
+   b) Abre galeria.js, copia una línea de ejemplo y cambia los datos.
+   c) Videos largos: súbelos a YouTube y usa solo su código.
+   d) Borra las tres líneas "Ejemplo" y sus archivos ejemplo-1/2/3.svg.
+
+5. QUE GOOGLE TE ENCUENTRE
+   a) Entra a https://search.google.com/search-console con tu cuenta de Google.
+   b) Agrega tu dirección como "Prefijo de URL" y verifícala con el archivo HTML
+      que te dan (súbelo al repositorio igual que los demás).
+   c) En "Sitemaps" envía: sitemap.xml
+   d) En "Inspección de URLs" pega tu dirección y pulsa "Solicitar indexación".
+   Google suele tardar de unos días a unas semanas en mostrarla. Ayuda mucho
+   poner el enlace en tu LinkedIn, ORCID, Google Académico y firma de correo.
+
+Alternativa más rápida: en https://app.netlify.com/drop arrastras esta carpeta
+y queda publicada al instante (luego haces los pasos 2 y 5 con esa dirección).
