@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://TU-DIRECCION-WEB/sitemap.xml
+Sitemap: https://ecerna10.github.io/sitemap.xml
