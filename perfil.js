@@ -5,7 +5,7 @@
 const PERFIL = {
   correo: "elicernamallqui@gmail.com",   // correo personal
   correo2: "eli.cerna.m@uni.pe",        // correo institucional UNI
-  linkedin: "",        // ej: "https://www.linkedin.com/in/tu-usuario"
+  linkedin: "https://www.linkedin.com/in/el%C3%AD-cerna-mallqui-691201224",
   orcid: "",           // ej: "https://orcid.org/0000-0000-0000-0000"
   scholar: "",         // Google Académico, ej: "https://scholar.google.com/citations?user=XXXX"
   researchgate: "",    // ej: "https://www.researchgate.net/profile/Tu-Nombre"

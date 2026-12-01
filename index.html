@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elí Cerna Mallqui | Geólogo de Exploración, Perú</title>
-<meta name="description" content="Elí Cerna Mallqui, geólogo de exploración del Perú. Geología estructural, geoquímica de exploración, modelamiento 3D e investigación en depósitos minerales de los Andes centrales. Galería de fotos y videos de campo.">
+<title>Elí Cerna Mallqui | Geólogo de Exploraciones, Perú</title>
+<meta name="description" content="Elí Cerna Mallqui, geólogo de exploraciones del Perú, Bachiller en Ingeniería Geológica (UNI). Exploración de depósitos cordilleranos, skarn y pórfidos Cu-Mo, geoquímica, sensores remotos y modelamiento 3D. Publicaciones, trayectoria y galería de campo.">
 <meta name="author" content="Elí Cerna Mallqui">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#14191B">
@@ -22,13 +22,16 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elí Cerna Mallqui",
-  "jobTitle": "Geólogo de exploración",
+  "jobTitle": "Geólogo de exploraciones",
+  "sameAs": ["https://www.linkedin.com/in/el%C3%AD-cerna-mallqui-691201224"],
+  "award": ["Top 10 jóvenes talentos del sector minero-energético, Hombres Roca 2025", "Becario MIMP 2026, University of Toronto"],
+  "knowsLanguage": ["es", "qu", "en"],
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Ingeniería" },
   "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
   "url": "https://ecerna10.github.io/",
   "image": "https://ecerna10.github.io/img/foto-perfil.jpg",
   "email": "mailto:elicernamallqui@gmail.com",
-  "knowsAbout": ["Geología estructural", "Geoquímica de exploración", "Depósitos polimetálicos cordilleranos", "Skarn", "Modelamiento 3D", "Exploración minera", "Metalogenia del Perú"]
+  "knowsAbout": ["Geología estructural", "Geoquímica de exploración", "Depósitos polimetálicos cordilleranos", "Skarn", "Modelamiento 3D", "Exploración minera", "Metalogenia del Perú", "Pórfidos Cu-Mo", "Sensores remotos", "Leapfrog Geo", "ioGAS"]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,8 +60,9 @@ img{max-width:100%}
 
 /* Portada */
 .portada{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--noche)}
-.portada-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.06);animation:acercar 14s ease-out forwards}
-.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,14,.35) 0%,rgba(10,13,14,.25) 40%,rgba(10,13,14,.85) 100%)}
+.portada-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.06);animation:acercar 14s ease-out forwards}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,13,14,.72) 0%,rgba(10,13,14,.35) 55%,rgba(10,13,14,.1) 100%),linear-gradient(180deg,rgba(10,13,14,.35) 0%,rgba(10,13,14,0) 35%,rgba(10,13,14,.8) 100%)}
+.portada .eyebrow,.portada h1,.portada .intro{text-shadow:0 2px 18px rgba(0,0,0,.45)}
 .portada .contenedor{position:relative;z-index:1;width:100%;padding-bottom:12vh;padding-top:120px}
 .eyebrow{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ocre)}
 .portada h1{margin:0;font-size:clamp(48px,9vw,112px);font-weight:700;max-width:12ch}
@@ -100,6 +104,7 @@ section{padding:112px 0}
 .espec h3{margin:20px 0 10px;font-size:21px;color:#fff}
 .espec p{margin:0;color:#B9C0C2;font-size:15px}
 
+.rejilla-3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 /* Investigación */
 .tesis{position:relative;overflow:hidden;background:var(--pizarra);color:var(--crema);border-radius:20px;padding:48px;margin-bottom:20px}
 .tesis::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;border:40px solid rgba(227,154,91,.12)}
@@ -115,10 +120,10 @@ section{padding:112px 0}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .filtros button{font:inherit;font-size:15px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #C9BFAE;background:transparent;color:var(--texto);cursor:pointer;transition:background .2s}
 .filtros button[aria-pressed="true"]{background:var(--noche);color:var(--crema);border-color:var(--noche)}
-.galeria{columns:3 300px;column-gap:18px}
-.item{break-inside:avoid;margin:0 0 18px;position:relative;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--borde)}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.item{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--borde)}
 .item button.abrir{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
-.item img{display:block;width:100%;height:auto;transition:transform .6s}
+.item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
 .item button.abrir:hover img{transform:scale(1.05)}
 .item video{display:block;width:100%}
 .item .yt{position:relative;aspect-ratio:16/9}
@@ -155,6 +160,60 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
 .revelar{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
 .revelar.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.revelar{opacity:1;transform:none}}
+
+/* Distinciones */
+.logros{background:var(--pizarra);color:#fff}
+.logros .contenedor{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0}
+.logro{padding:34px 24px;border-left:1px solid #34424A}
+.logro:first-child{border-left:0}
+.logro b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(26px,3vw,34px);color:var(--ocre);line-height:1.1}
+.logro span{display:block;margin-top:8px;font-size:14px;color:#C9D0D2}
+@media (max-width:700px){.logro{border-left:0;border-top:1px solid #34424A}.logro:first-child{border-top:0}}
+
+/* Trayectoria */
+.linea-tiempo{position:relative;margin-left:8px;padding-left:36px;border-left:2px solid var(--borde)}
+.hito{position:relative;padding-bottom:44px}
+.hito:last-child{padding-bottom:0}
+.hito::before{content:"";position:absolute;left:-46px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--crema);border:3px solid var(--ocre)}
+.hito.actual::before{background:var(--ocre)}
+.hito .fecha{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--oxido)}
+.hito h3{margin:6px 0 2px;font-size:22px}
+.hito .lugar{font-weight:500;color:#33393C}
+.hito p{margin:8px 0 0;color:var(--gris);max-width:760px}
+
+/* Publicaciones */
+.pubs{display:flex;flex-direction:column;gap:16px;margin-bottom:56px}
+.pub{display:flex;flex-wrap:wrap;gap:8px 28px;background:#fff;border:1px solid var(--borde);border-radius:16px;padding:26px 30px;transition:transform .3s,box-shadow .3s}
+.pub:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(20,25,27,.35)}
+.pub .anio{flex:0 0 72px;font-family:"Space Grotesk",sans-serif;font-size:28px;font-weight:700;color:var(--ocre);line-height:1.1}
+.pub .cuerpo{flex:1 1 400px;min-width:0}
+.pub .rol{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6A7276}
+.pub h3{margin:6px 0 6px;font-size:19px;line-height:1.35}
+.pub p{margin:0;color:var(--gris);font-size:15px}
+.subtitulo{margin:0 0 20px;font-size:24px}
+
+/* Reconocimientos y formación */
+.dos-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:56px}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid #2C3539}
+.lista li:last-child{border-bottom:0}
+.lista .a{flex:0 0 48px;font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--ocre)}
+.lista .t{color:#E4E0D8}
+.lista .t small{display:block;color:#9AA5A8;font-size:14px;margin-top:2px}
+details.cursos{margin-top:28px;border-top:1px solid #2C3539;padding-top:20px}
+details.cursos summary{cursor:pointer;font-weight:600;color:var(--ocre);min-height:44px;display:flex;align-items:center}
+details.cursos ul{margin:12px 0 0;padding-left:20px;color:#C9D0D2;font-size:15px}
+details.cursos li{margin:6px 0}
+
+/* Software por nivel */
+.niveles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.nivel{background:#fff;border:1px solid var(--borde);border-radius:16px;padding:26px}
+.nivel h3{margin:0 0 14px;font-size:18px;display:flex;align-items:center;gap:10px}
+.barras{display:flex;gap:4px}
+.barras i{display:block;width:18px;height:6px;border-radius:3px;background:#E2DBCD}
+.barras i.on{background:var(--ocre)}
+.nivel .chips{gap:8px}
+.nivel .chip{background:var(--crema);font-size:14px;padding:8px 14px}
 </style>
 </head>
 <body>
@@ -164,7 +223,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
     <a class="marca" href="#inicio">Elí Cerna</a>
     <nav class="menu" aria-label="Menú">
       <a href="#sobre-mi" data-i18n="nav_sobre">Sobre mí</a>
-      <a href="#especialidades" data-i18n="nav_espec">Especialidades</a>
+      <a href="#trayectoria" data-i18n="nav_tray">Trayectoria</a>
       <a href="#investigacion" data-i18n="nav_inv">Investigación</a>
       <a href="#galeria" data-i18n="nav_gal">Galería</a>
       <a href="#contacto" data-i18n="nav_cont">Contacto</a>
@@ -176,16 +235,25 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
 <section class="portada" id="inicio" style="padding:0">
   <img class="portada-img" id="img-portada" src="img/portada.jpg" alt="" aria-hidden="true">
   <div class="contenedor">
-    <p class="eyebrow" data-i18n="hero_eyebrow">Geólogo · Exploración minera · Perú</p>
+    <p class="eyebrow" data-i18n="hero_eyebrow">Geólogo de exploraciones · Perú</p>
     <h1>Elí Cerna Mallqui</h1>
-    <p class="intro" data-i18n="hero_intro">Trabajo entre el campo y los datos: geología estructural, geoquímica y modelamiento 3D aplicados a la búsqueda de depósitos minerales en los Andes centrales.</p>
+    <p class="intro" data-i18n="hero_intro">Exploración de depósitos polimetálicos cordilleranos, skarn y pórfidos Cu-Mo en los Andes centrales. Integro geología de campo, geoquímica, estructura, sensores remotos y modelamiento 3D para sustentar decisiones de perforación.</p>
     <div class="botones">
-      <a class="btn btn-1" href="#galeria" data-i18n="hero_btn1">Ver galería</a>
+      <a class="btn btn-1" href="#trayectoria" data-i18n="hero_btn1">Ver trayectoria</a>
       <a class="btn btn-2" href="#contacto" data-i18n="hero_btn2">Contacto</a>
     </div>
   </div>
-  <a class="bajar" href="#sobre-mi" aria-label="Bajar"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+  <a class="bajar" href="#logros" aria-label="Bajar"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
 </section>
+
+<div class="logros" id="logros">
+  <div class="contenedor">
+    <div class="logro revelar"><b>TOP 2</b><span data-i18n="lg1">de la promoción, Ingeniería Geológica UNI</span></div>
+    <div class="logro revelar"><b>PERUMIN 37</b><span data-i18n="lg2">Conferencista, Foro de Jóvenes Investigadores</span></div>
+    <div class="logro revelar"><b>MIMP 2026</b><span data-i18n="lg3">Becario, University of Toronto</span></div>
+    <div class="logro revelar"><b>Top 10</b><span data-i18n="lg4">Jóvenes talentos minero-energéticos, Hombres Roca 2025</span></div>
+  </div>
+</div>
 
 <main>
   <section id="sobre-mi">
@@ -194,12 +262,12 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
       <div class="sobre-texto revelar">
         <p class="etiqueta" data-i18n="sobre_eti">Sobre mí</p>
         <h2 class="titulo-sec" data-i18n="sobre_tit">Geología con los pies en el campo</h2>
-        <p data-i18n="sobre_p1">Soy geólogo formado en la Universidad Nacional de Ingeniería. Mi camino empezó como practicante y desde entonces me he desarrollado en geología de mina, perforación diamantina y exploración en el Perú central.</p>
-        <p data-i18n="sobre_p2">Me interesa entender cómo se forman los depósitos de los Andes y convertir datos de campo, sondajes y geoquímica en criterios claros para explorar. En paralelo desarrollo investigación aplicada con el objetivo de publicar y aportar a la comunidad geológica.</p>
+        <p data-i18n="sobre_p1">Soy Bachiller en Ingeniería Geológica por la Universidad Nacional de Ingeniería, donde egresé en el segundo puesto de mi promoción. Me he formado en exploración desde las prácticas: petrografía y microscopía de alteraciones, exploración avanzada de pórfidos Cu-Mo y epitermales de alta sulfuración, y hoy exploración brownfield de sistemas cordilleranos Zn-Pb-Ag-Cu y skarn distal.</p>
+        <p data-i18n="sobre_p2">Participo en el ciclo completo de exploración, desde el mapeo y la generación de targets hasta la perforación diamantina y el modelamiento 3D. En paralelo investigo y publico sobre metalogenia y depósitos del Perú, y fui presidente del SEG Student Chapter UNI.</p>
         <div class="datos">
           <div><span data-i18n="dato_base">Base</span>Lima, Perú</div>
-          <div><span data-i18n="dato_form">Formación</span>Universidad Nacional de Ingeniería</div>
-          <div><span data-i18n="dato_enf">Enfoque</span><b style="font-weight:500" data-i18n="dato_enf_v">Exploración minera</b></div>
+          <div><span data-i18n="dato_form">Formación</span><b style="font-weight:500" data-i18n="dato_form_v">Bachiller en Ing. Geológica, UNI</b></div>
+          <div><span data-i18n="dato_idi">Idiomas</span><b style="font-weight:500" data-i18n="dato_idi_v">Español, quechua, inglés intermedio</b></div>
         </div>
       </div>
     </div>
@@ -209,36 +277,105 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
     <div class="contenedor">
       <p class="etiqueta revelar" style="color:var(--ocre)" data-i18n="esp_eti">Especialidades</p>
       <h2 class="titulo-sec revelar" data-i18n="esp_tit">Lo que hago</h2>
-      <p class="bajada revelar" data-i18n="esp_baj">Cuatro herramientas que combino para leer el subsuelo y decidir dónde perforar.</p>
-      <div class="rejilla">
-        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M3 21h18"/></svg><h3 data-i18n="e1_t">Geología estructural</h3><p data-i18n="e1_p">Fallas, pliegues y vetas: controles estructurales de la mineralización a escala de distrito y de estructura.</p></article>
-        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/></svg><h3 data-i18n="e2_t">Geoquímica de exploración</h3><p data-i18n="e2_p">Isovalores, cocientes metálicos, elementos pathfinder y vectores hacia la mineralización.</p></article>
-        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12"/><path d="M21 7l-9 5-9-5"/></svg><h3 data-i18n="e3_t">Modelamiento 3D y datos</h3><p data-i18n="e3_p">Modelos geológicos en Leapfrog, análisis en Python y aprendizaje automático aplicado a la exploración.</p></article>
-        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v14"/><path d="M8 6h8"/><circle cx="12" cy="19" r="3"/></svg><h3 data-i18n="e4_t">Perforación y logueo</h3><p data-i18n="e4_p">Supervisión de perforación diamantina, logueo geológico de testigos y muestreo.</p></article>
+      <p class="bajada revelar" data-i18n="esp_baj">Las herramientas que combino para leer el subsuelo y decidir dónde perforar.</p>
+      <div class="rejilla rejilla-3">
+        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M3 21h18"/></svg><h3 data-i18n="e1_t">Cartografía y geología estructural</h3><p data-i18n="e1_p">Mapeo a escalas 1:200 y 1:500 de vetas, cuerpos, alteración y controles estructurales de la mineralización.</p></article>
+        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/></svg><h3 data-i18n="e2_t">Geoquímica de exploración</h3><p data-i18n="e2_p">Vectorización geoquímica con ioGAS, Python e IA, cocientes metálicos y elementos pathfinder.</p></article>
+        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><h3 data-i18n="e3_t">Sensores remotos</h3><p data-i18n="e3_p">Mapeo de alteración con Sentinel-2, ASTER y Landsat 9 para generar y priorizar targets a escala regional.</p></article>
+        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12"/><path d="M21 7l-9 5-9-5"/></svg><h3 data-i18n="e4_t">Modelamiento 3D</h3><p data-i18n="e4_p">Modelos litológicos, de vetas, cuerpos y dominios geológicos en Leapfrog Geo.</p></article>
+        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v14"/><path d="M8 6h8"/><circle cx="12" cy="19" r="3"/></svg><h3 data-i18n="e5_t">Perforación diamantina</h3><p data-i18n="e5_p">Diseño y supervisión de sondajes, logueo geológico e interpretación en secciones.</p></article>
+        <article class="espec revelar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L21 21"/><path d="M7.5 10h5M10 7.5v5"/></svg><h3 data-i18n="e6_t">Petrografía y mineralogía</h3><p data-i18n="e6_p">Microscopía óptica de alteraciones hipógenas y supérgenas en pórfidos, skarn y epitermales.</p></article>
       </div>
     </div>
   </section>
 
-  <section id="investigacion">
+  <section id="trayectoria">
+    <div class="contenedor">
+      <p class="etiqueta revelar" data-i18n="tr_eti">Trayectoria</p>
+      <h2 class="titulo-sec revelar" style="margin-bottom:48px" data-i18n="tr_tit">Experiencia</h2>
+      <div class="linea-tiempo">
+        <div class="hito actual revelar"><div class="fecha" data-i18n="h1_f">2025 · actualidad</div><h3 data-i18n="h1_t">Geólogo Junior de Exploraciones Brownfield</h3><div class="lugar">Volcan Compañía Minera S.A.A.</div><p data-i18n="h1_p">Exploración near mine y brownfield de sistemas polimetálicos cordilleranos en el Perú central: cartografía, generación de targets, programas de perforación diamantina, logueo y modelamiento 3D.</p></div>
+        <div class="hito revelar"><div class="fecha">2025</div><h3 data-i18n="h2_t">Practicante Profesional de Geología</h3><div class="lugar">Volcan Compañía Minera S.A.A.</div><p data-i18n="h2_p">Mapeo de exploración, supervisión de perforación diamantina, logueo con estimación visual de leyes y procesamiento geoquímico en ioGAS y Python.</p></div>
+        <div class="hito revelar"><div class="fecha">2024</div><h3 data-i18n="h3_t">Practicante Profesional de Geología, Exploraciones</h3><div class="lugar">Anama Valeria S.A.C.</div><p data-i18n="h3_p">Exploración avanzada de pórfidos Cu-Mo y epitermales de alta sulfuración en la Cordillera Oriental: logueo, mapeo distrital y de detalle, y bases de datos con QA/QC.</p></div>
+        <div class="hito revelar"><div class="fecha">2022 · 2023</div><h3 data-i18n="h4_t">Practicante Pre-Profesional de Geología</h3><div class="lugar">Geowissens S.A.C.</div><p data-i18n="h4_p">Petrografía, mineralogía y microscopía óptica de alteraciones en pórfidos, skarn y epitermales de alta y baja sulfuración.</p></div>
+        <div class="hito revelar"><div class="fecha">2023 · 2024</div><h3 data-i18n="h5_t">Presidente, SEG Student Chapter UNI</h3><div class="lugar">Society of Economic Geologists</div><p data-i18n="h5_p">Capítulo estudiantil de geología económica dedicado al estudio de depósitos minerales y su exploración.</p></div>
+        <div class="hito revelar"><div class="fecha">2019 · 2024</div><h3 data-i18n="h6_t">Ingeniería Geológica</h3><div class="lugar">Universidad Nacional de Ingeniería</div><p data-i18n="h6_p">Bachiller, segundo puesto de la promoción 2023-2.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="investigacion" style="padding-top:40px">
     <div class="contenedor">
       <p class="etiqueta revelar" data-i18n="inv_eti">Investigación</p>
-      <h2 class="titulo-sec revelar" data-i18n="inv_tit">Líneas de investigación</h2>
-      <p class="bajada revelar" data-i18n="inv_baj">Temas en los que trabajo y sobre los que preparo publicaciones.</p>
+      <h2 class="titulo-sec revelar" data-i18n="inv_tit">Publicaciones y ponencias</h2>
+      <p class="bajada revelar" data-i18n="inv_baj">Trabajos presentados en congresos y convenciones de geología y minería.</p>
+      <div class="pubs">
+        <article class="pub revelar"><div class="anio">2026</div><div class="cuerpo"><div class="rol" data-i18n="p1_r">Coautor · XVII Congreso Geológico Chileno, Valdivia</div><h3 data-i18n="p1_t">Expresiones de reseteo termocronológico en sistemas hidrotermales influenciados por el Batolito de la Costa: implicancias para la reconstrucción geocronológica y metalogenética del Perú</h3><p data-i18n="p1_p">A presentarse en diciembre de 2026.</p></div></article>
+        <article class="pub revelar"><div class="anio">2025</div><div class="cuerpo"><div class="rol" data-i18n="p2_r">Conferencista · PERUMIN 37, Foro de Jóvenes Investigadores</div><h3 data-i18n="p2_t">Clasificación de venillas hidrotermales en depósitos tipo pórfido de cobre</h3></div></article>
+        <article class="pub revelar"><div class="anio">2024</div><div class="cuerpo"><div class="rol" data-i18n="p3_r">Autor · XXII Congreso Peruano de Geología, Lima</div><h3 data-i18n="p3_t">Variación modal de minerales máficos en las fases intrusivas de depósitos tipo pórfido de cobre</h3></div></article>
+      </div>
+      <h3 class="subtitulo revelar" data-i18n="inv_sub">En desarrollo</h3>
       <div class="tesis revelar">
         <div class="eyebrow" style="margin:0" data-i18n="tesis_eti">Tesis de grado · UNI · en curso</div>
-        <h3 data-i18n="tesis_tit">Controles geológicos de la mineralización Zn-Pb-Ag-Cu en una veta cordillerana del Perú central</h3>
+        <h3 data-i18n="tesis_tit">Controles geológicos de la mineralización Zn-Pb-Ag-Cu y criterios de exploración en una veta cordillerana del Perú central</h3>
         <p data-i18n="tesis_p">Integración de geoquímica de isovalores y cocientes metálicos, análisis estructural y petrografía para definir zonas de enriquecimiento y criterios de exploración.</p>
       </div>
       <div class="rejilla">
         <article class="linea revelar"><div class="num">01</div><h3 data-i18n="l1_t">Metalogenia del Perú</h3><p data-i18n="l1_p">Distribución espacio-temporal de pórfidos, IOCG, VMS, skarn y epitermales a lo largo de los Andes peruanos.</p></article>
-        <article class="linea revelar"><div class="num">02</div><h3 data-i18n="l2_t">Depósitos de tipo skarn</h3><p data-i18n="l2_p">Definición de dominios geológicos para el modelamiento 3D de skarn distal de Zn-Pb-Ag.</p></article>
-        <article class="linea revelar"><div class="num">03</div><h3 data-i18n="l3_t">Litogeoquímica</h3><p data-i18n="l3_p">Horizontes favorables y trampas litológicas en secuencias carbonatadas, con un índice de mineralización propio.</p></article>
-        <article class="linea revelar"><div class="num">04</div><h3 data-i18n="l4_t">Datos y aprendizaje automático</h3><p data-i18n="l4_p">Modelos predictivos y vectores geoquímicos como apoyo a la toma de decisiones en exploración.</p></article>
+        <article class="linea revelar"><div class="num">02</div><h3 data-i18n="l2_t">Depósitos de tipo skarn</h3><p data-i18n="l2_p">Dominios geológicos para el modelamiento 3D de skarn distal de Zn-Pb-Ag.</p></article>
+        <article class="linea revelar"><div class="num">03</div><h3 data-i18n="l3_t">Litogeoquímica</h3><p data-i18n="l3_p">Horizontes favorables y trampas litológicas en secuencias carbonatadas.</p></article>
+        <article class="linea revelar"><div class="num">04</div><h3 data-i18n="l4_t">Datos e inteligencia artificial</h3><p data-i18n="l4_p">Modelos predictivos y vectores geoquímicos para apoyar decisiones de exploración.</p></article>
       </div>
     </div>
   </section>
 
-  <section id="galeria" style="padding-top:40px">
+  <section class="oscuro" id="reconocimientos">
+    <div class="contenedor dos-col">
+      <div>
+        <p class="etiqueta revelar" style="color:var(--ocre)" data-i18n="rec_eti">Reconocimientos</p>
+        <h2 class="titulo-sec revelar" style="margin-bottom:28px" data-i18n="rec_tit">Distinciones y becas</h2>
+        <ul class="lista revelar">
+          <li><span class="a">2025</span><span class="t" data-i18n="r1">Seleccionado entre los 10 jóvenes talentos del sector minero-energético, Hombres Roca</span></li>
+          <li><span class="a">2025</span><span class="t" data-i18n="r2">Aspire Leaders Program, Cohort 2025</span></li>
+          <li><span class="a">2024</span><span class="t" data-i18n="r3">Beca IV Congreso OMA Perú</span></li>
+          <li><span class="a">2024</span><span class="t" data-i18n="r4">Beca XXII Programa de Extensión Universitaria, OSINERGMIN</span></li>
+          <li><span class="a">2023</span><span class="t" data-i18n="r5">Beca II Cantera de Talentos para la Minería, IIMP</span></li>
+          <li><span class="a">2023</span><span class="t" data-i18n="r6">Primer puesto (grupal), concurso internacional Next Generation Explorers Award</span></li>
+          <li><span class="a">2022</span><span class="t" data-i18n="r7">Primer puesto, Concurso de Proyectos de Estudiantes FIGMM, UNI</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="etiqueta revelar" style="color:var(--ocre)" data-i18n="for_eti">Formación complementaria</p>
+        <h2 class="titulo-sec revelar" style="margin-bottom:28px" data-i18n="for_tit">Programas</h2>
+        <ul class="lista revelar">
+          <li><span class="a">2026</span><span class="t">MIMP Scholarship · University of Toronto<small data-i18n="f1">Planificación financiera y evaluación económica de proyectos mineros</small></span></li>
+          <li><span class="a">2024</span><span class="t">English for Career Development · University of Pennsylvania<small data-i18n="f2">Inglés para el desarrollo profesional</small></span></li>
+          <li><span class="a">2024</span><span class="t">XXII Programa de Extensión Universitaria · OSINERGMIN<small data-i18n="f3">Fiscalización de seguridad en minería subterránea y a tajo abierto</small></span></li>
+          <li><span class="a">2023</span><span class="t">II Cantera de Talentos para la Minería · IIMP<small data-i18n="f4">Geología aplicada, cadena de valor minera, sostenibilidad y liderazgo</small></span></li>
+          <li><span class="a">2023</span><span class="t">XV Programa Mentoring · IIMP<small data-i18n="f5">Programa de mentoría profesional</small></span></li>
+          <li><span class="a">2022</span><span class="t">MGU Coaching · WAAIME Perú<small data-i18n="f6">Liderazgo y pensamiento crítico</small></span></li>
+        </ul>
+        <details class="cursos revelar">
+          <summary data-i18n="cur_sum">Ver cursos especializados</summary>
+          <ul>
+            <li>Workshop Sistemas tipo Skarn-Pórfido · SEG UCE FIGEMPA, PhD. William Chávez Jr. (2023)</li>
+            <li>Introducción a Procesos Hidrotermales, Sistemas tipo Pórfido · PhD. William Chávez Jr. (2023)</li>
+            <li>Visión Actual de los Yacimientos Skarn y CRD en el Perú y en el Mundo · Rumbo a proEXPLO 2025</li>
+            <li>Yacimientos tipo Skarn, CRD y Cordilleranos en el Perú · proEXPLO (2023)</li>
+            <li>Geología Espectral: Sensores Remotos Aplicados a la Exploración · Rumbo a proEXPLO (2023)</li>
+            <li>Procesos Hidrotermales y Geoquímica de Depósitos Pórfido-Epitermal · Cursos ISE (2023)</li>
+            <li>Fundamentos del QA/QC en Exploraciones · Cursos ISE, 36 h (2024)</li>
+            <li>Python Básico e Intermedio para Ingenieros de Minas y Geólogos · Cursos ISE (2024)</li>
+            <li>Transecta de Pórfidos de Cobre en el Sur del Perú · SEG UNI (2024)</li>
+            <li>Transecta Pierina, Antamina, Huanzala en Áncash · SEG UNI (2023)</li>
+            <li>Transecta Trujillo, Huamachuco en La Libertad · SEG UNI (2022)</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
     <div class="contenedor">
       <p class="etiqueta revelar" data-i18n="gal_eti">Galería</p>
       <h2 class="titulo-sec revelar" data-i18n="gal_tit">Desde el campo</h2>
@@ -255,9 +392,11 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
   <section style="padding-top:40px">
     <div class="contenedor">
       <p class="etiqueta revelar" data-i18n="her_eti">Herramientas</p>
-      <h2 class="titulo-sec revelar" style="margin-bottom:32px" data-i18n="her_tit">Con qué trabajo</h2>
-      <div class="chips revelar">
-        <span class="chip">Leapfrog Geo</span><span class="chip">Python</span><span class="chip">pandas · matplotlib</span><span class="chip">Machine learning</span><span class="chip" data-i18n="ch_sig">SIG y cartografía</span><span class="chip">AutoCAD</span><span class="chip" data-i18n="ch_micro">Microscopía de opacos</span><span class="chip" data-i18n="ch_log">Logueo de testigos</span>
+      <h2 class="titulo-sec revelar" style="margin-bottom:32px" data-i18n="her_tit">Software</h2>
+      <div class="niveles">
+        <div class="nivel revelar"><h3><span data-i18n="n_av">Avanzado</span><span class="barras" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span></h3><div class="chips"><span class="chip">Leapfrog Geo</span><span class="chip">ioGAS</span><span class="chip">ArcGIS · ArcGIS Pro</span><span class="chip">QGIS</span><span class="chip">Adobe Illustrator</span></div></div>
+        <div class="nivel revelar"><h3><span data-i18n="n_in">Intermedio</span><span class="barras" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span></h3><div class="chips"><span class="chip">Python · Jupyter</span><span class="chip">GDMS Fusion</span><span class="chip">Power BI</span><span class="chip">Excel</span><span class="chip">Google Earth Pro</span></div></div>
+        <div class="nivel revelar"><h3><span data-i18n="n_ba">Básico</span><span class="barras" aria-hidden="true"><i class="on"></i><i></i><i></i></span></h3><div class="chips"><span class="chip">Datamine Studio RM</span><span class="chip">AutoCAD</span></div></div>
       </div>
     </div>
   </section>
@@ -271,7 +410,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
   </section>
 </main>
 
-<footer><div class="contenedor"><span>© <span id="anio">2026</span> Elí Cerna Mallqui</span><span data-i18n="pie">Geólogo · Lima, Perú</span></div></footer>
+<footer><div class="contenedor"><span>© <span id="anio">2026</span> Elí Cerna Mallqui</span><span data-i18n="pie">Geólogo de exploraciones · Lima, Perú</span></div></footer>
 
 <dialog id="visor" aria-label="Foto">
   <button class="ctrl cerrar" type="button" aria-label="Cerrar">×</button>
@@ -286,32 +425,51 @@ footer .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap
 <script>
 (function () {
   var EN = {
-    nav_sobre:"About", nav_espec:"Expertise", nav_inv:"Research", nav_gal:"Gallery", nav_cont:"Contact",
-    hero_eyebrow:"Geologist · Mineral exploration · Peru",
-    hero_intro:"I work between the field and the data: structural geology, geochemistry and 3D modelling applied to the search for mineral deposits in the Central Andes.",
-    hero_btn1:"View gallery", hero_btn2:"Contact",
+    nav_sobre:"About", nav_tray:"Experience", nav_inv:"Research", nav_gal:"Gallery", nav_cont:"Contact",
+    hero_eyebrow:"Exploration geologist · Peru",
+    hero_intro:"Exploration of Cordilleran polymetallic, skarn and Cu-Mo porphyry deposits in the Central Andes. I integrate field geology, geochemistry, structure, remote sensing and 3D modelling to support drilling decisions.",
+    hero_btn1:"View experience", hero_btn2:"Contact",
+    lg1:"of graduating class, Geological Engineering UNI", lg2:"Speaker, Young Researchers Forum", lg3:"Scholar, University of Toronto", lg4:"Young talents in mining and energy, Hombres Roca 2025",
     sobre_eti:"About me", sobre_tit:"Geology with boots on the ground",
-    sobre_p1:"I am a geologist trained at the National University of Engineering (UNI, Peru). I started as an intern and have since grown through mine geology, diamond drilling and exploration in central Peru.",
-    sobre_p2:"I am interested in how Andean ore deposits form and in turning field data, drill holes and geochemistry into clear exploration criteria. Alongside my work I carry out applied research aimed at publishing and contributing to the geological community.",
-    dato_base:"Based in", dato_form:"Education", dato_enf:"Focus", dato_enf_v:"Mineral exploration",
-    esp_eti:"Expertise", esp_tit:"What I do", esp_baj:"Four tools I combine to read the subsurface and decide where to drill.",
-    e1_t:"Structural geology", e1_p:"Faults, folds and veins: structural controls on mineralization at district and structure scale.",
-    e2_t:"Exploration geochemistry", e2_p:"Contour maps, metal ratios, pathfinder elements and vectors towards mineralization.",
-    e3_t:"3D modelling and data", e3_p:"Geological models in Leapfrog, analysis in Python and machine learning applied to exploration.",
-    e4_t:"Drilling and core logging", e4_p:"Diamond drilling supervision, geological core logging and sampling.",
-    inv_eti:"Research", inv_tit:"Research lines", inv_baj:"Topics I work on and am preparing publications about.",
+    sobre_p1:"I hold a Bachelor's degree in Geological Engineering from the National University of Engineering (UNI, Peru), where I graduated second in my class. My exploration training started as an intern: petrography and microscopy of alteration, advanced exploration of Cu-Mo porphyries and high-sulfidation epithermal systems, and now brownfield exploration of Cordilleran Zn-Pb-Ag-Cu and distal skarn systems.",
+    sobre_p2:"I take part in the full exploration cycle, from mapping and target generation to diamond drilling and 3D modelling. Alongside my work I research and publish on the metallogeny and ore deposits of Peru, and I served as president of the SEG Student Chapter UNI.",
+    dato_base:"Based in", dato_form:"Education", dato_form_v:"B.Sc. Geological Engineering, UNI", dato_idi:"Languages", dato_idi_v:"Spanish, Quechua, intermediate English",
+    esp_eti:"Expertise", esp_tit:"What I do", esp_baj:"The tools I combine to read the subsurface and decide where to drill.",
+    e1_t:"Mapping and structural geology", e1_p:"1:200 and 1:500 scale mapping of veins, orebodies, alteration and structural controls on mineralization.",
+    e2_t:"Exploration geochemistry", e2_p:"Geochemical vectoring with ioGAS, Python and AI, metal ratios and pathfinder elements.",
+    e3_t:"Remote sensing", e3_p:"Alteration mapping with Sentinel-2, ASTER and Landsat 9 to generate and rank targets at regional scale.",
+    e4_t:"3D modelling", e4_p:"Lithological, vein, orebody and geological domain models in Leapfrog Geo.",
+    e5_t:"Diamond drilling", e5_p:"Drill hole design and supervision, geological core logging and section interpretation.",
+    e6_t:"Petrography and mineralogy", e6_p:"Optical microscopy of hypogene and supergene alteration in porphyry, skarn and epithermal systems.",
+    tr_eti:"Career", tr_tit:"Experience",
+    h1_f:"2025 · present", h1_t:"Junior Brownfield Exploration Geologist", h1_p:"Near-mine and brownfield exploration of Cordilleran polymetallic systems in central Peru: mapping, target generation, diamond drilling programmes, core logging and 3D modelling.",
+    h2_t:"Geology Intern", h2_p:"Exploration mapping, diamond drilling supervision, core logging with visual grade estimation and geochemical processing in ioGAS and Python.",
+    h3_t:"Exploration Geology Intern", h3_p:"Advanced exploration of Cu-Mo porphyries and high-sulfidation epithermal systems in the Eastern Cordillera: core logging, district and detailed mapping, and QA/QC databases.",
+    h4_t:"Undergraduate Geology Intern", h4_p:"Petrography, mineralogy and optical microscopy of alteration in porphyry, skarn and high- and low-sulfidation epithermal systems.",
+    h5_t:"President, SEG Student Chapter UNI", h5_p:"Student chapter of economic geology devoted to the study of ore deposits and their exploration.",
+    h6_t:"Geological Engineering", h6_p:"Bachelor's degree, second in the 2023-2 graduating class.",
+    inv_eti:"Research", inv_tit:"Publications and talks", inv_baj:"Work presented at geology and mining congresses and conventions.",
+    p1_r:"Co-author · 17th Chilean Geological Congress, Valdivia", p1_t:"Thermochronological resetting in hydrothermal systems influenced by the Coastal Batholith: implications for the geochronological and metallogenic reconstruction of Peru", p1_p:"To be presented in December 2026.",
+    p2_r:"Speaker · PERUMIN 37, Young Researchers Forum", p2_t:"Classification of hydrothermal veinlets in porphyry copper deposits",
+    p3_r:"Author · 22nd Peruvian Geological Congress, Lima", p3_t:"Modal variation of mafic minerals in the intrusive phases of porphyry copper deposits",
+    inv_sub:"In progress",
     tesis_eti:"Undergraduate thesis · UNI · in progress",
-    tesis_tit:"Geological controls on Zn-Pb-Ag-Cu mineralization in a Cordilleran vein of central Peru",
+    tesis_tit:"Geological controls on Zn-Pb-Ag-Cu mineralization and exploration criteria in a Cordilleran vein of central Peru",
     tesis_p:"Integration of grade contouring and metal ratios, structural analysis and petrography to define enrichment zones and exploration criteria.",
     l1_t:"Metallogeny of Peru", l1_p:"Space-time distribution of porphyry, IOCG, VMS, skarn and epithermal deposits along the Peruvian Andes.",
-    l2_t:"Skarn deposits", l2_p:"Geological domain definition for 3D modelling of distal Zn-Pb-Ag skarn.",
-    l3_t:"Lithogeochemistry", l3_p:"Favourable horizons and lithological traps in carbonate sequences, with a new mineralization index.",
-    l4_t:"Data and machine learning", l4_p:"Predictive models and geochemical vectors to support exploration decisions.",
+    l2_t:"Skarn deposits", l2_p:"Geological domains for 3D modelling of distal Zn-Pb-Ag skarn.",
+    l3_t:"Lithogeochemistry", l3_p:"Favourable horizons and lithological traps in carbonate sequences.",
+    l4_t:"Data and artificial intelligence", l4_p:"Predictive models and geochemical vectors to support exploration decisions.",
+    rec_eti:"Recognition", rec_tit:"Awards and scholarships",
+    r1:"Selected among the 10 young talents of the mining and energy sector, Hombres Roca", r2:"Aspire Leaders Program, Cohort 2025", r3:"Scholarship, 4th OMA Peru Congress", r4:"Scholarship, 22nd University Extension Programme, OSINERGMIN", r5:"Scholarship, 2nd Mining Talent Programme, IIMP", r6:"First place (team), international Next Generation Explorers Award", r7:"First place, FIGMM Student Project Competition, UNI",
+    for_eti:"Further education", for_tit:"Programmes",
+    f1:"Financial planning and economic evaluation of mining projects", f2:"English for professional development", f3:"Safety oversight in underground and open-pit mining", f4:"Applied geology, mining value chain, sustainability and leadership", f5:"Professional mentoring programme", f6:"Leadership and critical thinking",
+    cur_sum:"See specialised courses",
     gal_eti:"Gallery", gal_tit:"From the field", gal_baj:"Photos and videos of geology, outcrops and field trips.",
     f_todo:"All", f_foto:"Photos", f_video:"Videos",
-    her_eti:"Tools", her_tit:"What I work with", ch_sig:"GIS and mapping", ch_micro:"Ore microscopy", ch_log:"Core logging",
+    her_eti:"Tools", her_tit:"Software", n_av:"Advanced", n_in:"Intermediate", n_ba:"Basic",
     con_tit:"Let's talk", con_baj:"Open to collaborating on exploration, applied research and publications about the Central Andes.",
-    pie:"Geologist · Lima, Peru",
+    pie:"Exploration geologist · Lima, Peru",
     l_correo:"Email", l_correo2:"UNI email", l_cv:"Download CV", vacio:"New content coming soon.", t_foto:"Photo", t_video:"Video"
   };
   var ES = {l_correo:"Correo", l_correo2:"Correo UNI", l_cv:"Descargar CV", vacio:"Pronto habrá contenido aquí.", t_foto:"Foto", t_video:"Video"};
