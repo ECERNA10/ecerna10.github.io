@@ -12,5 +12,6 @@ const PERFIL = {
   cv: "",              // sube tu CV en PDF a la carpeta img y escribe: "img/CV_Eli_Cerna.pdf"
 
   foto: "img/foto-perfil.jpg",
-  portada: "img/portada.jpg"
+  portada: "img/portada.jpg",
+  escudo: ""   // sube el escudo de la UNI (PNG con fondo transparente) a la carpeta img y escribe: "img/escudo-uni.png"
 };
