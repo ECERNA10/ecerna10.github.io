@@ -244,6 +244,20 @@ details.cursos li{margin:6px 0}
 .est-fotos img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .est-fotos figcaption{position:absolute;left:12px;bottom:12px;padding:5px 12px;border-radius:999px;background:rgba(20,25,27,.75);color:#fff;font-size:13px}
 @media (max-width:600px){.est-banner{min-height:340px}.escudo{width:64px}}
+/* Muestras del paper */
+.fig-destacada{margin-bottom:24px!important}
+.muestras-paper{margin:0 0 64px;background:#fff;border:1px solid var(--borde);border-radius:20px;padding:32px}
+.muestras-paper h3{margin:10px 0 8px;font-size:clamp(22px,2.6vw,30px)}
+.muestras-paper>p{color:var(--gris);margin:0 0 22px;font-size:16px}
+.mp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:640px){.mp-grid{grid-template-columns:repeat(2,1fr);gap:14px}.muestras-paper{padding:22px}}
+.mp-grid figure{margin:0}
+.mp-grid a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--borde);aspect-ratio:4/3;background:#f3efe7}
+.mp-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.mp-grid a:hover img{transform:scale(1.05)}
+.mp-grid figcaption{font-size:14px;color:var(--gris);margin-top:8px;line-height:1.35}
+.mp-grid figcaption b{display:block;color:var(--texto);font-size:15px;font-weight:600}
+.muestras-paper .pub-pdf{margin-top:22px}
 /* Figura destacada */
 .fig-destacada{display:flex;flex-wrap:wrap;gap:40px;align-items:center;margin:0 0 64px;background:#fff;border:1px solid var(--borde);border-radius:20px;padding:32px}
 .fig-img{flex:0 1 400px;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--borde)}
@@ -398,6 +412,9 @@ details.cursos li{margin:6px 0}
             <li data-i18n="es3_l1">Presidente del SEG Student Chapter UNI (2023 · 2024)</li>
             <li data-i18n="es3_l2">Primer puesto, Concurso de Proyectos de Estudiantes FIGMM (2022)</li>
             <li data-i18n="es3_l3">Transectas geológicas por Áncash, La Libertad y el sur del Perú</li>
+            <li data-i18n="es3_l4">Representante estudiantil (tercio) ante el Consejo de Facultad de la FIGMM (2022 · 2023)</li>
+            <li data-i18n="es3_l5">Brigadista voluntario de la UNI en gestión del riesgo de desastres, primeros auxilios y asistencia alimentaria (2021 · 2024)</li>
+            <li data-i18n="es3_l6">Salidas de campo con la Asociación Cultural de la Escuela de Campo de Ingeniería Geológica (desde 2019)</li>
           </ul>
         </article>
       </div>
@@ -415,7 +432,7 @@ details.cursos li{margin:6px 0}
       <p class="bajada revelar" data-i18n="inv_baj">Trabajos presentados en congresos y convenciones de geología y minería.</p>
       <div class="pubs">
         <article class="pub revelar"><div class="anio">2026</div><div class="cuerpo"><div class="rol" data-i18n="p1_r">Coautor · XVII Congreso Geológico Chileno, Valdivia</div><h3 data-i18n="p1_t">Expresiones de reseteo termocronológico en sistemas hidrotermales influenciados por el Batolito de la Costa: implicancias para la reconstrucción geocronológica y metalogenética del Perú</h3><p data-i18n="p1_p">A presentarse en diciembre de 2026.</p></div></article>
-        <article class="pub revelar"><div class="anio">2025</div><div class="cuerpo"><div class="rol" data-i18n="p2_r">Conferencista · PERUMIN 37, Foro de Jóvenes Investigadores</div><h3 data-i18n="p2_t">Clasificación de venillas hidrotermales en depósitos tipo pórfido de cobre</h3></div></article>
+        <article class="pub revelar"><div class="anio">2025</div><div class="cuerpo"><div class="rol" data-i18n="p2_r">Conferencista · PERUMIN 37, Foro de Jóvenes Investigadores</div><h3 data-i18n="p2_t">Clasificación y evolución de venillas hidrotermales en depósitos tipo pórfido de cobre</h3><p data-i18n="p2_p">Cerna, E. y Mata, W. Versión del autor.</p><a class="pub-pdf" href="docs/Cerna_Mata_2025_venillas_porfido.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 17h4"/></svg><span data-i18n="leer_pdf">Leer PDF</span></a></div></article>
         <article class="pub revelar"><div class="anio">2024</div><div class="cuerpo"><div class="rol" data-i18n="p3_r">Autor · XXII Congreso Peruano de Geología, Lima</div><h3 data-i18n="p3_t">Variación modal de minerales máficos en las fases intrusivas de depósitos tipo pórfido de cobre</h3><p data-i18n="p3_p">Cerna, E., Sayas, M. y Mata, W. Versión del autor.</p><a class="pub-pdf" href="docs/Cerna_et_al_2024_minerales_maficos_porfidos.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 17h4"/></svg><span data-i18n="leer_pdf">Leer PDF</span></a></div></article>
       </div>
       <figure class="fig-destacada revelar">
@@ -428,6 +445,13 @@ details.cursos li{margin:6px 0}
           <a class="fig-ver" href="img/esquema-venillas-porfido.jpg" target="_blank" rel="noopener" data-i18n="fig_ver">Ver en tamaño completo ↗</a>
         </figcaption>
       </figure>
+      <div class="muestras-paper revelar">
+        <div class="etiqueta" data-i18n="mp_eti">Del paper de venillas</div>
+        <h3 data-i18n="mp_tit">Muestras descritas en el estudio</h3>
+        <p data-i18n="mp_p">Algunas de las muestras de la colección del CIDM-UNI analizadas en el trabajo, ordenadas según la secuencia de venillas.</p>
+        <div class="mp-grid"><figure><a href="galeria/fotos/venilla-dq-toromocho.jpg" target="_blank" rel="noopener"><img src="galeria/fotos/mini/venilla-dq-toromocho.jpg" alt="Venilla DQ, Toromocho, Perú" loading="lazy"></a><figcaption><b data-i18n="mp_1">Venilla DQ</b>Toromocho, Perú</figcaption></figure><figure><a href="galeria/fotos/venillas-a-antapaccay.jpg" target="_blank" rel="noopener"><img src="galeria/fotos/mini/venillas-a-antapaccay.jpg" alt="Stockwork de venillas A, Antapaccay, Perú" loading="lazy"></a><figcaption><b data-i18n="mp_2">Stockwork de venillas A</b>Antapaccay, Perú</figcaption></figure><figure><a href="galeria/fotos/venillas-a-chuquicamata.jpg" target="_blank" rel="noopener"><img src="galeria/fotos/mini/venillas-a-chuquicamata.jpg" alt="Venillas A con alteración potásica, Chuquicamata, Chile" loading="lazy"></a><figcaption><b data-i18n="mp_3">Venillas A con alteración potásica</b>Chuquicamata, Chile</figcaption></figure><figure><a href="galeria/fotos/venilla-bmq-toromocho.jpg" target="_blank" rel="noopener"><img src="galeria/fotos/mini/venilla-bmq-toromocho.jpg" alt="Venilla BMQ, Toromocho, Perú" loading="lazy"></a><figcaption><b data-i18n="mp_4">Venilla BMQ</b>Toromocho, Perú</figcaption></figure><figure><a href="galeria/fotos/venilla-b-antapaccay.jpg" target="_blank" rel="noopener"><img src="galeria/fotos/mini/venilla-b-antapaccay.jpg" alt="Venilla B que corta una A, Antapaccay, Perú" loading="lazy"></a><figcaption><b data-i18n="mp_5">Venilla B que corta una A</b>Antapaccay, Perú</figcaption></figure><figure><a href="galeria/fotos/venilla-d-chuquicamata.jpg" target="_blank" rel="noopener"><img src="galeria/fotos/mini/venilla-d-chuquicamata.jpg" alt="Venilla D con turmalina, Chuquicamata, Chile" loading="lazy"></a><figcaption><b data-i18n="mp_6">Venilla D con turmalina</b>Chuquicamata, Chile</figcaption></figure></div>
+        <a class="pub-pdf" href="docs/Cerna_Mata_2025_venillas_porfido.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 17h4"/></svg><span data-i18n="mp_pdf">Leer el paper completo</span></a>
+      </div>
       <h3 class="subtitulo revelar" data-i18n="inv_sub">En desarrollo</h3>
       <div class="tesis revelar">
         <div class="eyebrow" style="margin:0" data-i18n="tesis_eti">Tesis de grado · UNI · en curso</div>
@@ -558,15 +582,15 @@ details.cursos li{margin:6px 0}
     h6_t:"Geological Engineering", h6_p:"Bachelor's degree, Top 2 of the 2023-2 graduating class.",
     inv_eti:"Research", inv_tit:"Publications and talks", inv_baj:"Work presented at geology and mining congresses and conventions.",
     p1_r:"Co-author · 17th Chilean Geological Congress, Valdivia", p1_t:"Thermochronological resetting in hydrothermal systems influenced by the Coastal Batholith: implications for the geochronological and metallogenic reconstruction of Peru", p1_p:"To be presented in December 2026.",
-    p2_r:"Speaker · PERUMIN 37, Young Researchers Forum", p2_t:"Classification of hydrothermal veinlets in porphyry copper deposits",
+    p2_r:"Speaker · PERUMIN 37, Young Researchers Forum", p2_t:"Classification and evolution of hydrothermal veinlets in porphyry copper deposits", p2_p:"Cerna, E. & Mata, W. Author's version (in Spanish).",
     p3_r:"Author · 22nd Peruvian Geological Congress, Lima", p3_p:"Cerna, E., Sayas, M. & Mata, W. Author's version (in Spanish).", leer_pdf:"Read PDF", p3_t:"Modal variation of mafic minerals in the intrusive phases of porphyry copper deposits",
     inv_sub:"In progress",
     nav_est:"Education", est_eti:"Education", est_sub:"Faculty of Geological, Mining and Metallurgical Engineering · Lima, Peru",
     es1_t:"B.Sc. in Geological Engineering", es1_p:"Graduated in the 2023-2 term as Top 2 of the class.", es1_s:"of the 2023-2 class",
     es2_e:"In progress", es2_t:"Undergraduate thesis", es2_p:"Geological controls on Zn-Pb-Ag-Cu mineralization and exploration criteria in a Cordilleran vein of central Peru.", es2_a:"Advisor",
-    es3_e:"University life", es3_t:"Beyond the classroom", es3_l1:"President of the SEG Student Chapter UNI (2023 · 2024)", es3_l2:"First place, FIGMM Student Project Competition (2022)", es3_l3:"Geological field transects across Áncash, La Libertad and southern Peru",
+    es3_e:"University life", es3_t:"Beyond the classroom", es3_l1:"President of the SEG Student Chapter UNI (2023 · 2024)", es3_l2:"First place, FIGMM Student Project Competition (2022)", es3_l3:"Geological field transects across Áncash, La Libertad and southern Peru", es3_l4:"Student representative on the FIGMM Faculty Council (2022 · 2023)", es3_l5:"UNI volunteer brigade member in disaster risk management, first aid and food assistance (2021 · 2024)", es3_l6:"Field trips with the Geological Engineering Field School Cultural Association (since 2019)",
     esf1:"UNI main building", esf2:"University campus",
-    fig_eti:"Featured figure", fig_tit:"Veinlet scheme in a Cu porphyry",
+    fig_eti:"Featured figure", mp_eti:"From the veinlet paper", mp_tit:"Samples described in the study", mp_p:"Some of the CIDM-UNI collection samples analysed in the paper, ordered by the veinlet sequence.", mp_pdf:"Read the full paper", mp_1:"DQ veinlet", mp_2:"A-veinlet stockwork", mp_3:"A veinlets with potassic alteration", mp_4:"BMQ veinlet", mp_5:"B veinlet cutting an A veinlet", mp_6:"D veinlet with tourmaline", fig_tit:"Veinlet scheme in a Cu porphyry",
     fig_p:"Scheme of a porphyry copper system showing the veinlet sequence (DQ → A → BMQ → B → C → D), the early halos (EDM, PGS and GRS), their cross-cutting relationships, the intrusive phases and associated textures, as well as the alteration zones and the distribution of Cu grade (%).",
     fig_src:"Modified from Cerna et al. (2024).", fig_ver:"View full size ↗",
     tesis_eti:"Undergraduate thesis · UNI · in progress",
